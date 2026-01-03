@@ -1,0 +1,7 @@
+# translator/rest_to_grpc.py
+from contracts.user_pb import UserRequest
+
+def translate_rest_to_grpc(data):
+    return UserRequest(
+        user_id=data["user_id"]
+    )

@@ -1,0 +1,7 @@
+# translator/grpc_to_rest.py
+def translate_grpc_to_rest(response):
+    return {
+        "id": response.id,
+        "name": response.name,
+        "email": response.email
+    }
